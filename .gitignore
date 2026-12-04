@@ -1,0 +1,84 @@
+# Visual Studio / MSVC
+.vs/
+.vscode/
+.idea/
+ipch/
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.aps
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.obj
+*.iobj
+*.ipdb
+*.tlog
+*.res
+*.exp
+*.lib
+*.dll
+*.exe
+*.log
+*.cache
+*.lastbuildstate
+*.rsp
+*.tmp
+*.tlb
+*.tlh
+*.tli
+
+# Build output directories
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+build/
+out/
+
+# vcpkg
+vcpkg_installed/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Excel temp files
+~$*.xls
+~$*.xlsx
+*.xls~
+*.xlsx~
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
